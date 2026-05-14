@@ -31,6 +31,8 @@ When the user asks for a paper review and gives a paper/PDF/text, create a self-
 
 Use `references/html-report-template.md` for the recommended page structure and visual style. The report should be easy to open locally in a browser and should not require external CSS, JavaScript, fonts, or network assets.
 
+Temporary extraction files, OCR output, intermediate `.txt` dumps, screenshots, or scratch artifacts must not be left in the user's working directory unless the user explicitly asks to keep them. Prefer system temp locations or a clearly named temporary subfolder, and delete intermediate files after the final HTML report is created and verified. Only the final report file should remain by default.
+
 Recommended filename:
 
 - Use `<paper-short-title>-ic-review.html` when the title is known.
@@ -96,6 +98,7 @@ Read `references/ic-review-checklist.md` when doing a detailed review, reviewing
 - When external literature comparison is required, prefer primary sources: the cited papers, ISSCC/VLSI/CICC/JSSC/TCAS/TMTT papers, IEEE/ACM pages, arXiv preprints, or official datasheets.
 - If browsing is unavailable or not requested, state that novelty is judged against the paper's cited baseline and internal evidence only.
 - When generating HTML, escape paper text and user-provided strings before inserting them into the page.
+- Before finishing, remove temporary extraction/cache files generated during the review unless the user explicitly requested them.
 
 ## Tone
 
