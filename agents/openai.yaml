@@ -1,0 +1,4 @@
+interface:
+  display_name: "IC Paper Reviewer"
+  short_description: "Review IC papers and generate HTML reports."
+  default_prompt: "Use $ic-paper-reviewer to review this integrated circuit paper and generate an HTML report covering novelty, weaknesses, conclusion reliability, and engineering lessons."
